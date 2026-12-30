@@ -1,0 +1,9 @@
+numpy>=1.24
+pandas>=1.5
+scipy>=1.10
+scikit-learn>=1.3
+matplotlib>=3.7
+pyyaml>=5.1        # 读取 config.yaml 参数文件（装了 torch 的话通常已自带）
+
+# CNN-RNN 分支（可选但建议；无 torch 时程序自动退化为纯 GBM）：
+# torch>=2.0   （建议直接使用 conda 环境 dyffusion_eq，已含 torch 2.6+CUDA）
